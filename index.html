@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shaik Awez | JavaScript Projects</title>
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap");
+
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: "Poppins", sans-serif;
+        background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+        color: #fff;
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+      }
+
+      header {
+        text-align: center;
+        padding: 2rem 1rem 1rem;
+      }
+
+      header h1 {
+        font-size: 2rem;
+        font-weight: 600;
+        color: #00e0ff;
+        letter-spacing: 1px;
+      }
+
+      header p {
+        color: #cce7ff;
+        margin-top: 0.5rem;
+      }
+
+      main {
+        width: 100%;
+        max-width: 1200px;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 1.5rem;
+        padding: 2rem;
+      }
+
+      .card {
+        background: rgba(255, 255, 255, 0.08);
+        backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.15);
+        border-radius: 15px;
+        padding: 1.5rem;
+        text-align: center;
+        transition: all 0.3s ease;
+        cursor: pointer;
+      }
+
+      .card:hover {
+        transform: translateY(-8px);
+        background: rgba(255, 255, 255, 0.15);
+        box-shadow: 0 8px 20px rgba(0, 224, 255, 0.2);
+      }
+
+      .card h2 {
+        font-size: 1.2rem;
+        color: #00e0ff;
+        margin-bottom: 0.5rem;
+      }
+
+      .card p {
+        font-size: 0.9rem;
+        color: #cce7ff;
+        margin-bottom: 1rem;
+      }
+
+      .card a {
+        text-decoration: none;
+        color: #111;
+        background: #00e0ff;
+        padding: 0.5rem 1rem;
+        border-radius: 20px;
+        font-weight: 500;
+        transition: background 0.3s;
+      }
+
+      .card a:hover {
+        background: #00bcd4;
+      }
+
+      footer {
+        text-align: center;
+        padding: 1rem;
+        font-size: 0.85rem;
+        color: #cce7ff;
+      }
+
+      footer a {
+        color: #00e0ff;
+        text-decoration: none;
+      }
+    </style>
+  </head>
+
+  <body>
+    <header>
+      <h1>💻 Shaik Awez - JavaScript Projects</h1>
+      <p>Explore my collection of JavaScript-based projects and mini apps.</p>
+    </header>
+
+    <main>
+      <!-- 🔹 Add your project links here -->
+      <div class="card">
+        <h2>Typing Master</h2>
+        <p>Test your typing speed and accuracy in real-time.</p>
+        <a href="https://incredible-biscuit-2e76aa.netlify.app/" target="_blank"
+          >Open</a
+        >
+      </div>
+
+      <div class="card">
+        <h2>Quick Sign</h2>
+        <p>Draw, save, and retrieve your digital signatures easily.</p>
+        <a href="https://gregarious-fox-c26de5.netlify.app/" target="_blank"
+          >Open</a
+        >
+      </div>
+
+      <div class="card">
+        <h2>Rocket Udaan</h2>
+        <p>A fun rocket that follows your mouse cursor dynamically.</p>
+        <a href="https://roaring-naiad-b0cbf8.netlify.app/" target="_blank"
+          >Open</a
+        >
+      </div>
+
+      <div class="card">
+        <h2>Number Guessing Game</h2>
+        <p>Try to guess the hidden number within limited attempts.</p>
+        <a href="https://startling-scone-3f97d1.netlify.app/" target="_blank"
+          >Open</a
+        >
+      </div>
+
+      <div class="card">
+        <h2>GitHub Profile Viewer</h2>
+        <p>Search and view GitHub profiles using API integration.</p>
+        <a href="https://timely-daffodil-052029.netlify.app/" target="_blank"
+          >Open</a
+        >
+      </div>
+
+      <div class="card">
+        <h2>Weather App</h2>
+        <p>Check the current weather of any city worldwide.</p>
+        <a href="https://cozy-sprite-5d0b03.netlify.app/" target="_blank"
+          >Open</a
+        >
+      </div>
+
+      <div class="card">
+        <h2>Registration Form</h2>
+        <p>Beautiful responsive form with email and password validation.</p>
+        <a href="https://leafy-dragon-65105f.netlify.app/" target="_blank"
+          >Open</a
+        >
+      </div>
+
+      <div class="card">
+        <h2>Image Slider</h2>
+        <p>Auto and manual image slider using HTML, CSS, and JS.</p>
+        <a href="https://creative-mandazi-acb2bd.netlify.app/" target="_blank"
+          >Open</a
+        >
+      </div>
+
+      <div class="card">
+        <h2>Joke Generator</h2>
+        <p>Generate random jokes using a public joke API.</p>
+        <a href="https://lustrous-fenglisu-75ea1e.netlify.app/" target="_blank"
+          >Open</a
+        >
+      </div>
+
+      <!-- Expense Tracker -->
+      <div class="card">
+        <h2>Expense Tracker</h2>
+        <p>Track your daily expenses and visualize spending patterns easily.</p>
+        <a href="https://dainty-torrone-e4a12c.netlify.app/" target="_blank">Open</a>
+      </div>
+
+      <!-- Filter Products -->
+      <div class="card">
+        <h2>Filter Products</h2>
+        <p>Search and filter products dynamically based on category or name.</p>
+        <a href="https://creative-croquembouche-7ead26.netlify.app/" target="_blank">Open</a>
+      </div>
+
+      <!-- Key Logger -->
+      <div class="card">
+        <h2>Key Logger</h2>
+        <p>
+          Monitor key presses in real-time and learn keyboard event handling.
+        </p>
+        <a href="https://silly-cucurucho-2c22a7.netlify.app/" target="_blank">Open</a>
+      </div>
+
+      <!-- Slider -->
+      <div class="card">
+        <h2>Slider</h2>
+        <p>Responsive slider with next/previous navigation buttons.</p>
+        <a href="https://brilliant-sherbet-ef29aa.netlify.app/" target="_blank">Open</a>
+      </div>
+
+      <!-- To-Do App -->
+      <div class="card">
+        <h2>To-Do App</h2>
+        <p>
+          Organize your daily tasks with a simple and interactive to-do list.
+        </p>
+        <a href="https://jovial-chaja-7f3421.netlify.app/" target="_blank">Open</a>
+      </div>
+
+      <!-- Add more project cards here as needed -->
+    </main>
+
+    <footer>
+      <p>
+        Made with ❤️ by
+        <a href="https://github.com/shaikawez59" target="_blank">Shaik Awez</a>
+      </p>
+    </footer>
+  </body>
+</html>
