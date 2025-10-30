@@ -1,0 +1,138 @@
+/* === General Reset === */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* === Layout === */
+body {
+  background: #f6f8fc;
+  color: #222;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  background: #fff;
+  padding: 2rem;
+  width: 90%;
+  max-width: 700px;
+  border-radius: 1rem;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* === Header === */
+h1 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  color: #0077ff;
+}
+
+/* === Form Section === */
+.inputField form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: space-between;
+}
+
+.inputField input,
+.inputField select {
+  flex: 1 1 45%;
+  padding: 0.7rem;
+  border: 1px solid #ddd;
+  border-radius: 0.5rem;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+.inputField input:focus,
+.inputField select:focus {
+  border-color: #0077ff;
+  box-shadow: 0 0 5px rgba(0, 119, 255, 0.3);
+}
+
+.inputField button {
+  width: 100%;
+  padding: 0.8rem;
+  background-color: #0077ff;
+  border: none;
+  border-radius: 0.5rem;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.inputField button:hover {
+  background-color: #005cd4;
+}
+
+/* === Clear All Button === */
+#clearBtn {
+  width: 100%;
+  margin-top: 1rem;
+  padding: 0.8rem;
+  background-color: #ff4d4d;
+  border: none;
+  border-radius: 0.5rem;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+#clearBtn:hover {
+  background-color: #e03e3e;
+}
+
+/* === Table === */
+.expensesList {
+  margin-top: 2rem;
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: center;
+}
+
+caption {
+  font-weight: 700;
+  margin-bottom: 1rem;
+  color: #333;
+}
+
+th {
+  background-color: #0077ff;
+  color: white;
+  padding: 0.8rem;
+  text-transform: uppercase;
+  font-size: 0.9rem;
+}
+
+td {
+  padding: 0.8rem;
+  border-bottom: 1px solid #eee;
+}
+
+tr:nth-child(even) {
+  background-color: #f3f6fc;
+}
+
+/* === Responsive === */
+@media (max-width: 600px) {
+  .inputField form {
+    flex-direction: column;
+  }
+
+  .inputField input,
+  .inputField select {
+    flex: 1 1 100%;
+  }
+}

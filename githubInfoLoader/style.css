@@ -1,0 +1,139 @@
+/* === Global Reset === */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* === Layout === */
+body {
+  background: #f0f4fb;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* === Container === */
+.container {
+  background: #fff;
+  padding: 2.5rem 2rem;
+  border-radius: 1rem;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  width: 90%;
+  max-width: 400px;
+}
+
+/* === Title === */
+h1 {
+  color: #0077ff;
+  margin-bottom: 1.5rem;
+  font-size: 1.8rem;
+}
+
+/* === Input and Button === */
+input {
+  width: 70%;
+  padding: 0.8rem;
+  border: 1px solid #ddd;
+  border-radius: 0.5rem;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+input:focus {
+  border-color: #0077ff;
+  box-shadow: 0 0 5px rgba(0, 119, 255, 0.3);
+}
+
+button {
+  padding: 0.8rem 1rem;
+  margin-left: 0.5rem;
+  background-color: #0077ff;
+  color: #fff;
+  border: none;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.3s ease;
+}
+
+button:hover {
+  background-color: #005cd4;
+}
+
+/* === Profile Data === */
+.data {
+  margin-top: 2rem;
+  padding: 1.5rem;
+  border-radius: 0.8rem;
+  background: #f8faff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+}
+
+.data h1 {
+  color: #222;
+  font-size: 1.5rem;
+}
+
+.data h3 {
+  color: #444;
+  font-size: 1rem;
+  margin-bottom: 1rem;
+}
+
+.data img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  border: 3px solid #0077ff;
+  margin: 1rem 0;
+  object-fit: cover;
+}
+
+.data h4 {
+  font-size: 0.95rem;
+  color: #333;
+  font-style: italic;
+  margin-bottom: 0.8rem;
+}
+
+.data p {
+  font-weight: 500;
+  color: #444;
+  margin-bottom: 0.8rem;
+}
+
+.data a {
+  display: inline-block;
+  margin-top: 0.5rem;
+  text-decoration: none;
+  color: #0077ff;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+.data a:hover {
+  color: #005cd4;
+}
+
+/* === Responsive === */
+@media (max-width: 500px) {
+  input {
+    width: 100%;
+    margin-bottom: 0.8rem;
+  }
+
+  button {
+    width: 100%;
+    margin: 0;
+  }
+
+  .data img {
+    width: 100px;
+    height: 100px;
+  }
+}

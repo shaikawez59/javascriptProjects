@@ -1,0 +1,60 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.container {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.slider {
+  width: 200px;
+  height: 200px;
+  position: relative;
+}
+.slide1 {
+  position: absolute;
+  z-index: 3;
+}
+.slide2 {
+  position: absolute;
+  z-index: 2;
+}
+.slide3 {
+  position: absolute;
+  z-index: 1;
+}
+button {
+  background-color: rgba(0, 0, 0, 0.5);
+  color: white;
+  border: none;
+  font-size: 2rem;
+  cursor: pointer;
+  padding: 5px 10px;
+  border-radius: 5px;
+}
+#prev {
+  left: 625px;
+}
+#next {
+  right: 625px;
+}
+.slides {
+  position: absolute;
+  opacity: 0;
+  transition: opacity 0.5s ease;
+}
+.slides.active {
+  opacity: 1;
+}
+.buttons {
+  position: absolute;
+  top: 50%;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  transform: translateY(-50%);
+}
